@@ -1,0 +1,5 @@
+{
+ "name":"cache-meter","version":"1.0.0","description":"查看 Codex 本地会话的提示词缓存命中率",
+ "skills":"./skills/",
+ "interface":{"displayName":"提示词缓存命中率","shortDescription":"查看当前会话、最近一次和近期会话的缓存用量","category":"Productivity","defaultPrompt":["查看当前会话的缓存命中率"]}
+}

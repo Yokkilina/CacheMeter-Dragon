@@ -1,0 +1,5 @@
+{
+ "name":"cache-tools-local",
+ "interface":{"displayName":"本地缓存工具"},
+ "plugins":[{"name":"cache-meter","source":{"source":"local","path":"./plugins/cache-meter"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}
